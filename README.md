@@ -1,3 +1,6 @@
+# Link github : https://github.com/deaselvianana-debug/Student-Task-Management.git
+# Link vidio : https://drive.google.com/file/d/1fHn_TmlVoEdfVN-F5jv7iriTEiYcDf6E/view?usp=drivesdk
+
 # Student Task Management
 
 Aplikasi web sederhana untuk mencatat dan mengelola tugas mahasiswa. Dibangun menggunakan Python, Flask, SQLite, REST API (JSON), HTML, CSS, dan JavaScript.
